@@ -93,7 +93,7 @@ Digital Systems (RTL Design) · Control Systems · Digital Signal Processing · 
 ## 📫 Connect With Me
 
 - 🌐 **Portfolio Website:** [krishnagoraioficial.github.io](https://krishnagoraioficial.github.io/)
-- 📄 **Resume (PDF):** [Resume_CV_with Vdo.pdf](https://drive.google.com/file/d/1phsUsNargXDwijsjPILzrlXe2vSfsmrK/view?usp=sharing)
+- 📄 **Resume (PDF):** [Latest Resume](https://drive.google.com/file/d/1phsUsNargXDwijsjPILzrlXe2vSfsmrK/view?usp=sharing)
 - 💼 **LinkedIn:** [linkedin.com/in/krishna-gorai](https://linkedin.com/in/krishna-gorai)
 - 📧 **Academic Email:** `25f1100001@es.study.iitm.ac.in`
 - 📧 **Personal Email:** `krishnagoraioficial@gmail.com`
